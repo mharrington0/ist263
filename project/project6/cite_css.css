@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f7ecd9;
+    color: #2b2220;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.2em;
+    margin: 0;
+}
+
+h1, h2, h3, h4 {
+    color: #a63d24;
+}
+
+a {
+    color: #1b6a8a;
+}
+
+.banner {
+    margin: 0;
+    padding: 45px 20px;
+    text-align: center;
+    font-size: 3em;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(90deg, #2e2347, #a63d24, #e8833a);
+}
+
+.titlerow {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 18px 30px;
+}
+
+.page-title {
+    margin: 0;
+}
+
+.site-nav {
+    background-color: #e37ead;
+    padding: 8px 10px;
+}
+
+.site-nav a {
+    color: #2e2347;
+    background-color: #dd9fe7;
+    padding: 4px 14px;
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    color: white;
+    background-color: #d15188;
+}
+
+.site-footer {
+    background-color: #2e2347;
+    padding: 25px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+@media (max-width: 700px) {
+    .banner {
+        font-size: 1.45em;
+        padding: 25px 10px;
+    }
+
+    .titlerow {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 15px 15px;
+    }
+
+    .page-title {
+        font-size: 1.6em;
+    }
+
+    .site-nav {
+        display: flex;
+        justify-content: space-around;
+        gap: 6px;
+        width: 100%;
+    }
+
+    .site-nav span {
+        display: none;
+    }
+
+    .site-nav a {
+        font-size: 0.85em;
+        padding: 4px 8px;
+    }
+
+    .site-footer {
+        padding: 15px 10px;
+    }
+}
